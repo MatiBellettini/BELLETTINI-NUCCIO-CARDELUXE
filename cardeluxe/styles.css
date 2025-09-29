@@ -79,8 +79,8 @@ h1, h2, h3 {
 /* CARRUSEL */
 .carousel-title {
   position: absolute;
-  top: 20px;
-  left: 30px;
+  top: 30px;
+  left: 40px;
   font-family: 'Syne', sans-serif;
   font-size: 3rem;
   font-weight: bold;
@@ -135,6 +135,36 @@ h1, h2, h3 {
 
 .carousel-slide p {
   color: #a3a3a3;
+}
+
+.carousel-slide {
+  position: relative;
+}
+
+.info-overlay {
+  position: absolute;
+  bottom: 40px;
+  left: 50px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 1rem;
+  border-radius: 9px;
+  font-weight: 600;
+  color: #ffffff;
+  max-width: 300px;
+}
+
+.info-overlay h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.info-overlay p {
+  margin: 0.3rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #f66161;
 }
 
 /* ESTADÍSTICAS */
