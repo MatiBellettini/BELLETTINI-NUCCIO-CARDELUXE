@@ -1,0 +1,210 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
+
+h1, h2, h3 {
+  font-family: 'Syne', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  z-index: 1000;
+}
+
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #dc2626;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(to bottom, #000000, #0a0a0a);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 5rem;
+}
+
+.hero h1 {
+  font-size: 4rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.cta {
+  background: linear-gradient(to right, #dc2626, #a00000);
+  padding: 1rem 2rem;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* CARRUSEL */
+.carousel-title {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  font-family: 'Syne', sans-serif;
+  font-size: 3rem;
+  font-weight: bold;
+  display: inline-block;
+  background: linear-gradient(to right, #dc2626, #ffffff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  z-index: 10;
+}
+
+.carousel-title span {
+  display: inline-block;
+  background: linear-gradient(to right, #ffffff, #dc2626);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+.carousel {
+  overflow: hidden;
+  max-width: 100%;
+  height: auto;
+  margin: 2rem 0;
+  position: relative;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel-slide {
+  min-width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #111111;
+  padding: 2rem;
+}
+
+.carousel-slide img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.carousel-slide h3 {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+}
+
+.carousel-slide p {
+  color: #a3a3a3;
+}
+
+/* ESTADÍSTICAS */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 4rem 2rem;
+}
+
+.stat-box {
+  background-color: #dc2626;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  width: 200px;
+  font-weight: bold;
+}
+
+.stat-box span {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* BENEFICIOS */
+.beneficios {
+  padding: 4rem 2rem;
+  background-color: #111111;
+  text-align: center;
+}
+
+.beneficios-icons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.beneficio-icon {
+  background-color: #1f1f1f;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 180px;
+}
+
+.beneficio-icon span {
+  display: block;
+  font-size: 1.5rem;
+  color: #dc2626;
+  margin-bottom: 0.5rem;
+}
+
+.beneficios ul {
+  list-style: none;
+  padding: 0;
+  color: #a3a3a3;
+}
+
+.beneficios li {
+  margin-bottom: 0.5rem;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #000000;
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.9rem;
+  color: #737373;
+}
