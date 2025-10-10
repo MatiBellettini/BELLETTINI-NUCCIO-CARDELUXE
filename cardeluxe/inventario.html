@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventario | Car Deluxe</title>
+  <link rel="stylesheet" href="inventario.css" />
+  <link rel="stylesheet" href="index.css" />
+
+</head>
+<body>
+
+  <!-- ✅ Barra de navegación -->
+  <nav class="navbar">
+    <div class="logo-container">
+       <div class="logo"><img src="C:\Users\matib\OneDrive\Escritorio\proyecto\BELLETTINI-NUCCIO-CARDELUXE\cardeluxe\imagenes\logoauto.png">
+    <br>Car Deluxe</div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="#">Inventario</a></li>
+      <li><a href="#">Servicios</a></li>
+      <li><a href="#">Financiación</a></li>
+      <li><a href="#">¿Por qué Premium?</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+    <div class="nav-contact">
+      <span>📞 +34 698 52 78 98</span>
+      <a href="#" class="btn-cita">Reservar Cita</a>
+    </div>
+  </nav>
+
+  <!-- ✅ Filtros -->
+  <section class="filtros">
+    <h2>Filtrar Vehículos</h2>
+    <select id="marcaFiltro">
+      <option value="">Marca</option>
+      <option value="Mercedes">Mercedes</option>
+      <option value="BMW">BMW</option>
+      <option value="Audi">Audi</option>
+      <option value="Ferrari">Ferrari</option>
+    </select>
+
+    <select id="modeloFiltro">
+      <option value="">Modelo</option>
+      <option value="G63">G63 AMG</option>
+      <option value="M4">M4 Competition</option>
+      <option value="R8">R8 V10</option>
+      <option value="488">488 GTB</option>
+    </select>
+
+    <select id="precioFiltro">
+      <option value="">Precio</option>
+      <option value="0-100000">Hasta €100.000</option>
+      <option value="100000-200000">€100.000 - €200.000</option>
+      <option value="200000+">Más de €200.000</option>
+    </select>
+
+  </section>
+
+  <!-- ✅ Inventario -->
+  <section class="inventario">
+    <h2>Inventario Premium</h2>
+    <div class="vehiculos-grid" id="vehiculos">
+      <!-- Tarjetas de autos -->
+      <div class="vehiculo-card" data-marca="Mercedes" data-modelo="G63" data-precio="180000">
+        <img src="imagenes/mercedes-amg-g63-edition-1.jpg" alt="Mercedes G63 AMG" />
+        <h3>Mercedes-Benz G63 AMG</h3>
+        <p>V8 Biturbo · 577 HP · €180.000</p>
+      </div>
+
+      <div class="vehiculo-card" data-marca="BMW" data-modelo="M4" data-precio="95000">
+        <img src="imagenes/BMW_M5COMPETITION.jpg" alt="BMW M5 Competition" />
+        <h3>BMW M5 Competition</h3>
+        <p>510 HP · Tracción trasera · €95.000</p>
+      </div>
+
+      <div class="vehiculo-card" data-marca="Audi" data-modelo="R8" data-precio="160000">
+        <img src="imagenes/AUDIOR8V10.jpg" alt="Audi R8 V10" />
+        <h3>Audi R8 V10</h3>
+        <p>Motor V10 · Quattro · €160.000</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ✅ Panel de administrador -->
+  <section class="admin-panel">
+    <button onclick="abrirPanel()">🔒 Acceder al Panel de Administración</button>
+    <div id="panelAdmin" style="display: none;">
+      <input type="password" id="claveAdmin" placeholder="Contraseña" />
+      <button onclick="validarClave()">Ingresar</button>
+
+      <div id="panelContenido" style="display: none;">
+        <h3>Panel de Administración</h3>
+        <button>Cargar Vehículo</button>
+        <button>Modificar Vehículo</button>
+        <button>Eliminar Vehículo</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ Pie de página -->
+  <footer class="footer">
+    <!-- ... mismo footer que ya tenés ... -->
+  </footer>
+
+  <script src="inventario.js"></script>
+</body>
+</html>
