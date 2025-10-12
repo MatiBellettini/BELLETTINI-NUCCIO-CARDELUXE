@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f172a;
+  font-family: 'Inter', sans-serif;
+  color: #f3f4f6;
+}
+
+.servicios {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.servicios h2 {
+  font-size: 2.4rem;
+  color: #fac815;
+  margin-bottom: 2rem;
+}
+
+.servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.servicio-card {
+  background-color: #1f2937;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+.servicio-card h3 {
+  color: #fa1515;
+  margin-bottom: 0.5rem;
+}
+
+.servicio-card p {
+  color: #e5e7eb;
+  font-size: 0.95rem;
+}

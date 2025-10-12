@@ -11,3 +11,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
   setInterval(moveCarousel, 5000); // Cambia cada 5 segundos
 });
+
+document.addEventListener("DOMContentLoaded", function() {
+  const formNewsletter = document.getElementById("newsletterForm");
+
+  if (formNewsletter) {
+    formNewsletter.addEventListener("submit", function(event) {
+      event.preventDefault();
+      alert("✅ Tu suscripción ha sido exitosa. ¡Gracias por unirte a Car Deluxe Premium!");
+      formNewsletter.reset();
+    });
+  }
+});

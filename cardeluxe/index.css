@@ -12,6 +12,17 @@ h1, h2, h3 {
 }
 
 /* NAVBAR */
+.btn-cita {
+  background-color: #fa1515;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.btn-cita:hover {
+  background-color: #c81010;
+}
 .navbar {
   display: flex;
   justify-content: space-between;

@@ -1,3 +1,16 @@
+.btn-cita {
+  background-color: #fa1515;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.btn-cita:hover {
+  background-color: #c81010;
+}
+
+
 /* === Filtros === */
 .filtros {
   background-color: #1f2937;
@@ -8,6 +21,10 @@
   flex-wrap: wrap;
   color: #f3f4f6;
 }
+/* 
+Sección de filtros con fondo gris oscuro, espacio entre elementos
+y diseño flexible adaptable a distintos tamaños.
+*/
 
 .filtros h2 {
   width: 100%;
@@ -16,6 +33,9 @@
   margin-bottom: 1rem;
   color: #fa1515;
 }
+/* 
+Título centrado de la sección de filtros, color rojo y tipografía grande.
+*/
 
 .filtros select {
   padding: 0.6rem;
@@ -25,6 +45,9 @@
   color: #f3f4f6;
   font-size: 1rem;
 }
+/* 
+Diseño de los menús desplegables de filtro con fondo oscuro y texto claro.
+*/
 
 /* === Inventario === */
 .inventario {
@@ -39,12 +62,18 @@
   margin-bottom: 2rem;
   color: #fa1515;
 }
+/* 
+Encabezado grande y centrado del inventario con color rojo.
+*/
 
 .vehiculos-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 2rem;
 }
+/* 
+Distribuye las tarjetas de autos en una cuadrícula flexible.
+*/
 
 .vehiculo-card {
   background-color: #1f2937;
@@ -57,12 +86,19 @@
 .vehiculo-card:hover {
   transform: scale(1.03);
 }
+/* 
+Cada tarjeta de vehículo tiene fondo oscuro, bordes redondeados, sombra,
+y un efecto de agrandamiento al pasar el cursor.
+*/
 
 .vehiculo-card img {
   width: 100%;
   height: 200px;
   object-fit: cover;
 }
+/* 
+Imagen adaptada a la tarjeta, cubriendo toda el área sin deformarse.
+*/
 
 .vehiculo-card h3 {
   font-size: 1.4rem;
@@ -75,6 +111,9 @@
   font-size: 0.95rem;
   color: #e5e7eb;
 }
+/* 
+Define el estilo de los textos dentro de cada tarjeta.
+*/
 
 /* === Panel de administrador === */
 .admin-panel {
@@ -83,6 +122,9 @@
   text-align: center;
   color: #f3f4f6;
 }
+/* 
+Área del panel de administración con fondo gris oscuro y texto claro.
+*/
 
 .admin-panel input {
   padding: 0.6rem;
@@ -92,6 +134,9 @@
   background-color: #374151;
   color: #f3f4f6;
 }
+/* 
+Campos de entrada con estilo uniforme.
+*/
 
 .admin-panel button {
   padding: 0.6rem 1rem;
@@ -107,3 +152,6 @@
 .admin-panel button:hover {
   background-color: #b91c1c;
 }
+/* 
+Botones del panel en color rojo, con efecto más oscuro al pasar el mouse.
+*/

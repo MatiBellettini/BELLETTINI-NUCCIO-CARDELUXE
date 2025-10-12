@@ -1,0 +1,394 @@
+/* ==============================
+   ESTILOS GENERALES
+   ============================== */
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000000;
+  color: #f3f4f6;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Títulos */
+h1, h2, h3 {
+  font-family: 'Syne', sans-serif;
+  color: #ffffff;
+}
+
+/* Enlaces */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ==============================
+   NAVBAR
+   ============================== */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000000;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #2c2c2c;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fa1515;
+}
+
+.logo img {
+  width: 45px;
+  height: auto;
+  vertical-align: middle;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: #f3f4f6;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #fa1515;
+}
+
+.nav-contact {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-cita {
+  background-color: #fa1515;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.btn-cita:hover {
+  background-color: #c81010;
+}
+
+/* ==============================
+   HERO
+   ============================== */
+
+.financiacion-hero {
+  text-align: center;
+  padding: 6rem 2rem 4rem;
+  background: linear-gradient(to bottom, #000000, #111111);
+}
+
+.financiacion-hero .linea-roja {
+  color: #fa1515;
+  font-weight: bold;
+}
+
+.financiacion-hero .destacado {
+  color: #fa1515;
+}
+
+.financiacion-hero p {
+  max-width: 700px;
+  margin: 1rem auto 0;
+  color: #a3a3a3;
+  line-height: 1.6;
+}
+
+/* ==============================
+   PLANES DE FINANCIACIÓN
+   ============================== */
+
+.planes-financiacion {
+  padding: 4rem 2rem;
+  text-align: center;
+  background-color: #0a0a0a;
+}
+
+.planes-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.plan {
+  background-color: #1a1a1a;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plan:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(250, 21, 21, 0.4);
+}
+
+.plan h3 {
+  color: #ffffff;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.plan p {
+  color: #a3a3a3;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.plan-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 1rem;
+  color: #f3f3f3;
+}
+
+.plan-info span strong {
+  color: #fa1515;
+}
+
+.plan ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin-bottom: 1rem;
+}
+
+.plan ul li {
+  margin-bottom: 0.5rem;
+  color: #e5e5e5;
+}
+
+.btn-plan {
+  background: linear-gradient(to right, #dc2626, #a00000);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-plan:hover {
+  background: linear-gradient(to right, #b91c1c, #7a0000);
+}
+
+/* Plan destacado */
+.destacado-plan {
+  border: 2px solid #fa1515;
+}
+
+.destacado-plan .etiqueta {
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  background-color: #fa1515;
+  color: white;
+  font-size: 0.8rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+}
+
+/* ==============================
+   BOTÓN DE SOLICITUD
+   ============================== */
+
+.solicitud {
+  text-align: center;
+  padding: 3rem 0;
+  background-color: #0a0a0a;
+}
+
+.btn-solicitud {
+  background-color: #fa1515;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-solicitud:hover {
+  background-color: #c81010;
+}
+
+/* ==============================
+   ESTADÍSTICAS
+   ============================== */
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 4rem 2rem;
+  background-color: #111111;
+}
+
+.stat-box {
+  background-color: #dc2626;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  width: 200px;
+  font-weight: bold;
+  color: white;
+}
+
+.stat-box span {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ==============================
+   FAQ
+   ============================== */
+
+.faq {
+  padding: 4rem 2rem;
+  background-color: #000000;
+  text-align: center;
+}
+
+.faq h2 {
+  color: #fa1515;
+  margin-bottom: 2rem;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background-color: #1a1a1a;
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.faq-item h4 {
+  color: #fa1515;
+  margin-bottom: 0.5rem;
+}
+
+.faq-item p {
+  color: #a3a3a3;
+  line-height: 1.5;
+}
+
+/* ==============================
+   FOOTER
+   ============================== */
+
+.footer {
+  background-color: #1a1a1a;
+  color: #f3f4f6;
+  padding: 3rem 2rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.footer h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fa1515;
+}
+
+.footer h2 span {
+  color: #ffffff;
+}
+
+.footer h4 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #fa1515;
+}
+
+.footer a {
+  color: #e5e7eb;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-newsletter input {
+  width: 100%;
+  padding: 0.6rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #000000;
+  color: #f3f4f6;
+  margin-bottom: 0.5rem;
+}
+
+.footer-newsletter button {
+  width: 100%;
+  padding: 0.6rem;
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.footer-newsletter button:hover {
+  background-color: #b91c1c;
+}
+
+.footer-bottom {
+  border-top: 1px solid #374151;
+  padding-top: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.footer-bottom ul {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
